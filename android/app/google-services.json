@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "774124386120",
+    "project_id": "mini-food-delivery-app",
+    "storage_bucket": "mini-food-delivery-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:774124386120:android:bd2182a11248fd691ea57d",
+        "android_client_info": {
+          "package_name": "com.example.mini_food_ordering_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZbS2SbZt6LJtx_5qaoIc-mlCRETbhRXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

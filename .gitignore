@@ -53,3 +53,5 @@ app.*.map.json
 /server/firebase_key.json
 /server/.dart_tool/
 /server/food.db
+
+.vscode/
